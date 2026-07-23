@@ -17,10 +17,12 @@ Open http://localhost:3000.
 npm run build
 ```
 
-## Run With Docker Compose
+## Run With Docker Compose And Nginx
 
 ```bash
 docker compose up --build
 ```
+
+Docker builds the static Next.js output and serves it with Nginx.
 
 Open http://localhost:3000.
